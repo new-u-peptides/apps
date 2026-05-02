@@ -65,7 +65,7 @@
     "react-hook-form": "catalog:",
     "urql": "catalog:",
     "usehooks-ts": "catalog:",
-    "uuid": "11.0.4",
+    "uuid": "14.0.0",
     "zod": "catalog:"
   },
   "devDependencies": {
