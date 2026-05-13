@@ -16,7 +16,7 @@
     "@opentelemetry/instrumentation-http": "catalog:",
     "@opentelemetry/sdk-trace-node": "catalog:",
     "@opentelemetry/semantic-conventions": "catalog:",
-    "uuid": "11.0.4"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@opentelemetry/api": "catalog:",
